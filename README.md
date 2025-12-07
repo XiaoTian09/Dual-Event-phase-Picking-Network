@@ -1,0 +1,5 @@
+Neural Network–Based Dual-Event Detection and Picking for Downhole Microseismic Monitoring
+
+Introduction: A dual-event detection and arrival time picking model for downhole microseismic monitoring based on a Fully Convolutional Network (FCN) is proposed. This model processes fixed-length three-component waveform data and encodes the P-wave and S-wave with opposite polarities to enhance phase discrimination. The model has been successfully applied to field data.
+
+"sample_train.py": Data augmentation, including moving P-wave windows, three-component rotation, amplitude adjustment, and linear decay of the P-wave. "auto_data_output3_ori.py": Synthetic dual-event generation code. "add_decay_noise2.py": Adds real noise and normalizes labels. "add_badtrace.py": Adds noise as bad traces. "add_badtrace2.py": Adds noise in the form of a sine curve as bad traces. "train.py": Model training code. "predict_theoretical.py": Model prediction code. "train_data. npz (https://zenodo.org/records/17846172) ": The data used to train the model.
